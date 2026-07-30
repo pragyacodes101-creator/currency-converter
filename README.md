@@ -1,2 +1,2 @@
 # currency-converter
-currency converter using html css and javascript
+Currency converter using html css and javascript
